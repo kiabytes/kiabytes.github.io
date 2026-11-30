@@ -87,7 +87,7 @@ textarea:focus-visible {
     --text-light: #66615B;
 
     --accent: #A6B59F;
-    --accent-dark: #84947D;
+    --accent-dark: #7d8b4a;
 
     --white: #FFFFFF;
     --border: #DDD5C9;
@@ -321,7 +321,7 @@ textarea:focus-visible {
 }
 
 .button-primary:hover {
-    background: var(--accent-dark);
+    background: #F28C38;
 }
 
 .button-secondary {
